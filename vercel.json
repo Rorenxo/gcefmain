@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api/|.*\\..*).*)",
+      "destination": "/index.html",
+    "buildCommand": "CI=false npm run build"
+    }
+  ]
+}

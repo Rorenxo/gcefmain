@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+body { font-family: "Poppins", sans-serif }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Dark Professional Theme */
+    --background:#000000 !important;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 64%;
+
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 83%;
+
+    --radius: 0.5rem;
+
+    /* Department Colors */
+    --ccs-orange: 24 95% 53%;
+    --ceas-blue: 217 91% 60%;
+    --cahs-red: 0 84% 60%;
+    --chtm-pink: 330 81% 60%;
+    --cba-yellow: 45 93% 47%;
+
+    /* Chart Colors */
+    --chart-1: 24 95% 53%;
+    --chart-2: 217 91% 60%;
+    --chart-3: 0 84% 60%;
+    --chart-4: 330 81% 60%;
+    --chart-5: 45 93% 47%;
+  }
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-fade-in-delay {
+  animation: fadeIn 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-item {
+  animation: fadeIn 0.6s ease-out forwards;
+  opacity: 0;
+  animation-fill-mode: both;
+}
+
+.animate-fade-in-item:nth-child(1) { animation-delay: 0.4s; }
+.animate-fade-in-item:nth-child(2) { animation-delay: 0.6s; }
+.animate-fade-in-item:nth-child(3) { animation-delay: 0.8s; }
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  :root {
+
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --border: 214.3 31.8% 91.4%;; 
+
+    --input: 214.3 31.8% 91.4%;
+
+  }
+}
